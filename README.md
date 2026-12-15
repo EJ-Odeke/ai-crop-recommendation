@@ -1,10 +1,6 @@
 
 # AI-Driven Crop Recommendation System
-<p align="center">
-  <img width="100%"
-       alt="AI-Driven Crop Recommendation"
-       src="https://github.com/user-attachments/assets/e5e415fe-0494-49b8-a4de-2ca024b0fe10" />
-</p>
+
 
 ## 1. Project Overview
 
